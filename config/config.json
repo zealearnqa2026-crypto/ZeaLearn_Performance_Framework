@@ -1,0 +1,22 @@
+{
+  "base_url": "https://demo-zealearn.zealogics.info",
+  "headless": false,
+  "slow_mo": 150,
+  "default_timeout_ms": 180000,
+  "video_completion_timeout_sec": 1200,
+  "max_pages_per_course": 40,
+  "course_search_wait_ms": 15000,
+  "post_action_wait_ms": 7000,
+  "page_load_wait_ms": 15000,
+  "course_open_wait_ms": 25000,
+  "login_stabilization_wait_ms": 25000,
+  "login_attempts": 4,
+  "course_open_attempts": 4,
+  "stagger_login_ms": 7000,
+  "stagger_course_search_ms": 5000,
+  "smart_video_max_wait_sec": 1200,
+  "smart_video_stall_sec": 45,
+  "trace_on_failure": true,
+  "video_on_failure": true,
+  "screenshot_on_failure": true
+}
